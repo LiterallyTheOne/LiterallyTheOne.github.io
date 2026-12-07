@@ -25,8 +25,6 @@
 
 ## Ongoing
 
-* 📅 Add latest update date and change that date to created date
-
 ## seositecheckup
 
 * To address URL canonicalization issues, it is recommended to select a primary URL for your webpage and set up
@@ -53,6 +51,7 @@
 
 ## Done
 
+* 📅 Add latest update date and change that date to created date
 * 🧹 Make the posts' section smaller and tutorials' section bigger
 * 🧹 Put the tutorials' section before posts' section
 
