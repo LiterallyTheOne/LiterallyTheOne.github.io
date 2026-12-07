@@ -23,6 +23,8 @@
 
 * 📋 Does changing slides count as an event in google analytics?
 
+* Check why doesn't `lastmod`  work with gitinfo and why doesn't hugo have access to gitinfo
+
 ## Ongoing
 
 ## seositecheckup
