@@ -1,15 +1,52 @@
-{{- $types := site.Params.searchTypes | default (slice "posts" "tutorials") -}}
-{{- $pages := where .Site.RegularPages "Type" "in" $types -}}
+{
+  {- $types := site.Params.searchTypes | default (slice "posts""tutorials") -
+  }
+}
+{
+  {- $pages := where .Site.RegularPages "Type""in" $types -
+  }
+}
 [
-  {{- range $i, $page := $pages -}}
-    {{- if $i }},{{ end }}
-    {
-      "title": {{ $page.Title | jsonify }},
-      "description": {{ $page.Params.description | default $page.Summary | plainify | jsonify }},
-      "content": {{ $page.Plain | jsonify }},
-      "url": {{ $page.RelPermalink | jsonify }},
-      "image": {{ $page.Params.image | jsonify }},
-      "date": {{ $page.Params.date | jsonify }}
+  {
+    {- range $i, $page := $pages -
     }
-  {{- end -}}
+  }
+    {
+    {- if $i
+    }
+  },
+  {
+    { end
+    }
+  }
+    {
+    "title": {
+      { $page.Title | jsonify
+      }
+    },
+    "description": {
+      { $page.Description | default $page.Summary | plainify | jsonify
+      }
+    },
+    "content": {
+      { $page.Plain | jsonify
+      }
+    },
+    "url": {
+      { $page.RelPermalink | jsonify
+      }
+    },
+    "image": {
+      { $page.Params.image | jsonify
+      }
+    },
+    "date": {
+      { $page.Params.date | jsonify
+      }
+    }
+  }
+  {
+    {- end -
+    }
+  }
 ]
