@@ -5,8 +5,6 @@
 * 🌄 Make a shortcode for images
 * 🪾Should I make a submodule for the posts as well?
 
-* 📅Add latest update date and change that date to created date
-
 * ⌨ Table of content different headers indentation
 * 🤖 think about the background of the manifest
 
@@ -23,8 +21,9 @@
 
 * 🤔 Decide if I should move the helper functions to antoher separate repository
 
-* 🧹 Make the posts' section smaller and tutorials' section bigger
-* 🧹 Put the tutorials' section before posts' section
+* 📋 Does changing slides count as an event in google analytics?
+
+## Ongoing
 
 ## seositecheckup
 
@@ -51,6 +50,10 @@
 * Check why TailwindCSS typography didn't perform well on iPhone's Chrome
 
 ## Done
+
+* 📅 Add latest update date and change that date to created date
+* 🧹 Make the posts' section smaller and tutorials' section bigger
+* 🧹 Put the tutorials' section before posts' section
 
 * 💡Should I only include a page once in search results?
 * 🔗put the source code in frontmatter
