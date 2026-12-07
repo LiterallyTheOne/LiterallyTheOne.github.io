@@ -21,6 +21,8 @@
 
 * 🤔 Decide if I should move the helper functions to antoher separate repository
 
+* 📋 Does changing slides count as an event in google analytics?
+
 ## Ongoing
 
 * 📅 Add latest update date and change that date to created date
