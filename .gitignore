@@ -7,3 +7,5 @@ helper/to_upload/
 .hugo_build.lock
 
 .DS_Store
+
+.vscode/
