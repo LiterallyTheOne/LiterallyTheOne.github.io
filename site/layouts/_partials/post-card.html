@@ -32,9 +32,12 @@
     </a>
 
     <time class="flex text-sm text-gray-500" datetime="{{ .Date }}">
-        {{ .Date.Format "2006-01-02" }}
+        Published: {{ .Date.Format "2006-01-02" }}
     </time>
 
+    <time class="flex text-sm text-gray-500" datetime="{{ .Lastmod }}">
+        Last Updated: {{ .Lastmod.Format "2006-01-02" }}
+    </time>
 
     <div class="flex gap-2 flex-wrap justify-center">
         {{ with .Params.tags }}
