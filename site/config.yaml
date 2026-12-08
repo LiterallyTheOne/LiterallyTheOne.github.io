@@ -41,11 +41,3 @@ markup:
     style: github
     noClasses: False
 
-enableGitInfo: true
-
-frontmatter:
-  lastmod:
-    - :git
-    - lastmod
-    - :fileModTime
-    - date
