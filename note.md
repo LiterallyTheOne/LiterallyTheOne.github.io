@@ -23,7 +23,7 @@
 
 * 📋 Does changing slides count as an event in google analytics?
 
-* Check why doesn't `lastmod`  work with gitinfo and why doesn't hugo have access to gitinfo
+* ⊹📈 2D matrixes don't render correctly
 
 ## Ongoing
 
@@ -43,6 +43,7 @@
 
 ## TODO not that important
 
+* Check why doesn't `lastmod`  work with gitinfo and why doesn't hugo have access to gitinfo
 * Add a section for courses
 * Add a section for concepts
 * post date and summary on top?
